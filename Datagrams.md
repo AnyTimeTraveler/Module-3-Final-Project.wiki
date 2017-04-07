@@ -1,4 +1,4 @@
-# HIP4
+# Beacon
 
 ```
 | B | C | N | 4 |
