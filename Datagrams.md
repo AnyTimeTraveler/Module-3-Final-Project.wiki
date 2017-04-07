@@ -6,6 +6,14 @@
 |     ADDR 0    |
 |     ADDR 1    |
 ```
+# HIP4
+```
+|    H   |    I   |    P   |    4   |
+|              SrcAddr              |
+|              DstAddr              |
+|     SrcPort     |     DstPort     |
+|LinkCost| NULL   |  NULL  |   TTL  |
+```
 
 # TCP
 
