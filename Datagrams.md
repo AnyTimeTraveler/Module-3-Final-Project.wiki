@@ -18,9 +18,9 @@
 # TCP
 
 ```
-|          T         |   C    |   P   |  4    |
+|          R         |   T    |   P   |  4    |
 |              SEQUENCE NUMBER                |
 |             ACKNOWLEDGE NUMBER              |
-|SYN|ACK|FIN|RST|0000|00000000| WINDOW SIZE   |
+|SYN|ACK|FIN|RST|0000|00000000|000000000000000|
 0                    1        2               4
 ```
